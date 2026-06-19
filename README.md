@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Srinivas Yalagali 👋
+B.Tech Student in Computer Science Engineering (Artificial Intelligence)
+ Aspiring Data Analyst passionate about transforming data into meaningful insights.
 
-<!--
-**SrinivasYalagali/SrinivasYalagali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+- Python
+- SQL
+- Power BI
+- MS Excel
+- Data Analysis
+- Database Management
 
-Here are some ideas to get you started:
+## Currently Learning
+- Advanced SQL
+- Power BI Dashboards
+- Data Visualization
+- Data Analytics Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Customer Shopping Behaviour Analysis
+- Student Performance Analysis using Python & SQL
+
+## Connect with Me
+
+📧 Email: sriprojects1712@gmail.com
+
+🔗 LinkedIn:
+https://www.linkedin.com/in/srinivasyalagali/
+
+📍 Chennai, Tamil Nadu, India
+
+## Career Goal
+
+To build a successful career in Data Analytics by applying analytical thinking, technical skills, and continuous learning to solve real-world business problems.
